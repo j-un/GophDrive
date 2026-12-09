@@ -43,7 +43,7 @@ require (
 	github.com/google/s2a-go v0.1.11 // indirect
 	github.com/googleapis/enterprise-certificate-proxy v0.3.26 // indirect
 	github.com/googleapis/gax-go/v2 v2.27.0 // indirect
-	github.com/yuin/goldmark-highlighting/v3 v3.1.1 // indirect
+	github.com/yuin/goldmark-highlighting/v3 v3.1.2 // indirect
 	github.com/yuin/goldmark/v2 v2.1.16 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0 // indirect

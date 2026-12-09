@@ -20,7 +20,7 @@ require (
 	github.com/dlclark/regexp2/v2 v2.14.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/jun/gophdrive/core v0.0.0-00010101000000-000000000000 // indirect
-	github.com/yuin/goldmark-highlighting/v3 v3.1.1 // indirect
+	github.com/yuin/goldmark-highlighting/v3 v3.1.2 // indirect
 	github.com/yuin/goldmark/v2 v2.1.16 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
